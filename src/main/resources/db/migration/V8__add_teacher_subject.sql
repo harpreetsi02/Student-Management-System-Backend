@@ -1,0 +1,2 @@
+ALTER TABLE app_user
+ADD COLUMN subject VARCHAR(100) NULL;

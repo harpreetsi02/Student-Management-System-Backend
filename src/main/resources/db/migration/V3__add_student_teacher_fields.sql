@@ -1,0 +1,11 @@
+-- Student profile extra fields
+ALTER TABLE app_user
+ADD COLUMN enrollment_number VARCHAR(50) NULL,
+ADD COLUMN profile_image_url VARCHAR(500) NULL,
+ADD COLUMN date_of_birth DATE NULL,
+ADD COLUMN gender ENUM('MALE','FEMALE','OTHER') NULL,
+ADD COLUMN father_name VARCHAR(100) NULL,
+ADD COLUMN mother_name VARCHAR(100) NULL,
+ADD COLUMN alternate_phone VARCHAR(20) NULL,
+ADD COLUMN city VARCHAR(100) NULL,
+ADD COLUMN state VARCHAR(100) NULL;
