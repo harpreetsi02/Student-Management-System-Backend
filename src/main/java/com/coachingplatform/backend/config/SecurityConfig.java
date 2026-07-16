@@ -79,14 +79,17 @@ public class SecurityConfig {
     @Bean
     public CorsConfigurationSource corsConfigurationSource() {
         CorsConfiguration config = new CorsConfiguration();
-        config.addAllowedOrigin("http://localhost:3000");  // ye specifically add karo
-        config.addAllowedOriginPattern("*");
+
+        config.addAllowedOrigin("http://localhost:3000");
+        config.addAllowedOrigin("https://student-management-system-frontend-pink.vercel.app");
+
         config.addAllowedMethod("*");
         config.addAllowedHeader("*");
         config.setAllowCredentials(true);
 
         UrlBasedCorsConfigurationSource source = new UrlBasedCorsConfigurationSource();
         source.registerCorsConfiguration("/**", config);
+
         return source;
     }
 }

@@ -45,7 +45,7 @@ CREATE TABLE enrollment_counter (
     id              CHAR(36)        NOT NULL PRIMARY KEY,
     coaching_id     CHAR(36)        NOT NULL,
     counter_key     VARCHAR(200)    NOT NULL,
-    last_value      BIGINT          NOT NULL DEFAULT 0,
+    `last_value`      BIGINT          NOT NULL DEFAULT 0,
     UNIQUE KEY uq_counter_key (counter_key),
     FOREIGN KEY (coaching_id) REFERENCES coaching(id)
 );
