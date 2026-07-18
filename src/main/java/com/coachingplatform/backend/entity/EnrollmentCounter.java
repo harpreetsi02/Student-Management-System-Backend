@@ -18,6 +18,6 @@ public class EnrollmentCounter {
     @Column(nullable = false, unique = true)
     private String counterKey;
 
-    @Column(nullable = false, name = "last_value") 
+    @Column(nullable = false, name = "sequence_value")
     private long lastValue = 0;
 }
