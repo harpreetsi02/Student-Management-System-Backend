@@ -10,7 +10,6 @@ import com.coachingplatform.backend.exception.ResourceNotFoundException;
 import com.coachingplatform.backend.repository.AppUserRepository;
 import com.coachingplatform.backend.repository.BatchRepository;
 import com.coachingplatform.backend.repository.CoachingRepository;
-import com.coachingplatform.backend.repository.CourseRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
@@ -24,7 +23,6 @@ public class TeacherService {
 
     private final AppUserRepository  userRepo;
     private final CoachingRepository coachingRepo;
-    private final CourseRepository   courseRepo;
     private final BatchRepository    batchRepo;
     private final PasswordEncoder    passwordEncoder;
 
@@ -57,6 +55,7 @@ public class TeacherService {
     }
 
     // ── All teachers ───────────────────────────────────────
+    @Transactional(readOnly = true)
     public List<TeacherResponse> getTeachers(String coachingId, String search) {
         if (search != null && !search.isBlank())
             return userRepo.searchTeachers(coachingId, search.toLowerCase())

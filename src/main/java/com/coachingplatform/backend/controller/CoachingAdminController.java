@@ -35,7 +35,6 @@ public class CoachingAdminController {
 
     private final EnrollmentRepository enrollmentRepo;
     private final EnrollmentFormatRepository enrollmentFormatRepository;
-    private final CourseRepository courseRepo;
     private final BatchRepository batchRepo;
     private final AppUserRepository userRepo;
 

@@ -7,7 +7,6 @@ import com.coachingplatform.backend.repository.AppUserRepository;
 import com.coachingplatform.backend.security.JwtService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.security.authentication.*;
-import org.springframework.security.core.AuthenticationException;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 

@@ -5,7 +5,6 @@ import com.coachingplatform.backend.entity.Module;
 import com.coachingplatform.backend.entity.Pdf;
 import com.coachingplatform.backend.entity.StudentPdfAccess;
 import com.coachingplatform.backend.exception.ResourceNotFoundException;
-import com.coachingplatform.backend.repository.AppUserRepository;
 import com.coachingplatform.backend.repository.ModuleRepository;
 import com.coachingplatform.backend.repository.PdfRepository;
 import com.coachingplatform.backend.repository.StudentPdfAccessRepository;
@@ -23,7 +22,6 @@ import software.amazon.awssdk.services.s3.presigner.model.GetObjectPresignReques
 import java.io.IOException;
 import java.time.Duration;
 import java.util.List;
-import java.util.UUID;
 
 @Service
 @RequiredArgsConstructor
@@ -34,7 +32,6 @@ public class PdfService {
     private final S3Client                 s3Client;
     private final S3Presigner              s3Presigner;
     private final StudentPdfAccessRepository accessRepo;  // add karo
-    private final AppUserRepository userRepo;      // add karo
 
     @Value("${app.aws.bucket-name}")
     private String bucketName;

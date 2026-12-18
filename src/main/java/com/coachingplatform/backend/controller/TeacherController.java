@@ -26,7 +26,6 @@ public class TeacherController {
     private final AttendanceService attendanceService;
     private final ResultService     resultService;
     private final BatchRepository batchRepo;
-    private final CourseRepository courseRepo;
     private final NoticeService     noticeService;
     private final EnrollmentRepository enrollmentRepository;
 

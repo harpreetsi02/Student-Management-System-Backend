@@ -15,7 +15,6 @@ import java.util.*;
 public class AttendanceService {
 
     private final AttendanceRepository  attendanceRepo;
-    private final AppUserRepository     userRepo;
     private final BatchRepository       batchRepo;
     private final EnrollmentRepository  enrollmentRepo;  // ye add karo
 

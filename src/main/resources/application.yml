@@ -1,8 +1,8 @@
 spring:
     datasource:
         url: jdbc:mysql://localhost:3306/coaching_platform?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC
-        username: root
-        password: user1234
+        username: coaching_user
+        password: CoachingLocal@2026
         driver-class-name: com.mysql.cj.jdbc.Driver
 
     jpa:
@@ -29,9 +29,9 @@ app:
     aws:
         access-key: ${AWS_ACCESS_KEY} 
         secret-key: ${AWS_SECRET_KEY} 
-        region: ap-south-1        # Mumbai region
-        bucket-name: coaching-platform-pdfs-111200748414-ap-south-1-an
+        region: ${AWS_REGION}        # Mumbai region
+        bucket-name: ${AWS_BUCKET_NAME}
     jwt:
-        secret: "3cfa76ef14937c1c0ea519f8fc057a80fcd04a7420f8e8bcd0a7567c272e007b"
+        secret: ${JWT_SECRET_KEY}
         access-token-expiry: 900000
         refresh-token-expiry: 604800000
